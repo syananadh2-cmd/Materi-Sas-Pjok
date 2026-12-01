@@ -1,0 +1,1016 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Materi Voli dan Basket</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: satu halaman belajar, dua bab (voli, basket), diagram lapangan di tiap bab, tabel bisa digeser di layar kecil */
+:root{
+  --bg:#f6f5f1; --fg:#1d2330; --muted:#5b6475; --card:#ffffff; --line:#d9dbe1;
+  --accent:#c2410c; --blue:#1d4f91; --chip:#e9eef6;
+  --vcourt:#2c6db3; --vfront:#3f82c8; --wood:#dfb27a; --ckey:#c9944f;
+  --cline:#fffdf5; --ink-court:#3a2a12;
+  --f-head:"Space Grotesk","Segoe UI",system-ui,sans-serif;
+  --f-body:"Inter","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#12161f; --fg:#e8ebf2; --muted:#9aa3b5; --card:#1a202c; --line:#2b3344;
+    --accent:#fb923c; --blue:#7fb2f0; --chip:#222b3c;
+    --vcourt:#1f4d80; --vfront:#2a609b; --wood:#8a6232; --ckey:#74501f;
+    --cline:#f3efe2; --ink-court:#f3efe2; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#12161f; --fg:#e8ebf2; --muted:#9aa3b5; --card:#1a202c; --line:#2b3344;
+  --accent:#fb923c; --blue:#7fb2f0; --chip:#222b3c;
+  --vcourt:#1f4d80; --vfront:#2a609b; --wood:#8a6232; --ckey:#74501f;
+  --cline:#f3efe2; --ink-court:#f3efe2; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{
+  background:var(--bg); color:var(--fg); font-family:var(--f-body); font-size:16px; line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left,0px)); padding-right:max(16px, env(safe-area-inset-right,0px));
+  padding-block:0 48px;
+}
+body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); background:var(--bg); z-index:10}
+.wrap{max-width:760px; margin:0 auto}
+header{padding-top:28px}
+h1{font-family:var(--f-head); font-size:clamp(1.7rem,6vw,2.4rem); line-height:1.15; margin:0 0 8px; text-wrap:balance}
+.sub{color:var(--muted); margin:0 0 18px}
+nav{position:sticky; top:env(safe-area-inset-top,0px); z-index:11; background:var(--bg); padding:10px 0; display:flex; gap:8px; flex-wrap:wrap; border-bottom:1px solid var(--line)}
+nav a{font-family:var(--f-head); font-weight:500; font-size:.92rem; text-decoration:none; color:var(--fg); background:var(--chip); padding:6px 14px; border-radius:999px}
+nav a:focus-visible,a:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+section{padding-top:36px}
+h2{font-family:var(--f-head); font-size:clamp(1.4rem,5vw,1.9rem); color:var(--blue); margin:0 0 4px; text-wrap:balance}
+h3{font-family:var(--f-head); font-size:1.12rem; margin:30px 0 8px; text-wrap:balance}
+p{margin:0 0 12px; max-width:68ch}
+ul,ol{margin:0 0 12px; padding-left:1.25rem; max-width:68ch}
+li{margin-bottom:4px}
+.facts{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:14px 0}
+.fact{background:var(--card); border:1px solid var(--line); border-radius:8px; padding:10px 12px; min-width:0}
+.fact b{display:block; font-family:var(--f-head); font-size:1.25rem; color:var(--accent); font-variant-numeric:tabular-nums}
+.fact span{font-size:.85rem; color:var(--muted)}
+figure{margin:14px 0 18px}
+figure svg{display:block; width:100%; height:auto; max-height:70vh; background:var(--card); border:1px solid var(--line); border-radius:8px}
+figcaption{font-size:.88rem; color:var(--muted); margin-top:6px}
+.scroll{overflow-x:auto; margin:8px 0 16px; border:1px solid var(--line); border-radius:8px; background:var(--card)}
+table{border-collapse:collapse; width:100%; min-width:520px; font-size:.93rem}
+th,td{text-align:left; vertical-align:top; padding:8px 10px; border-bottom:1px solid var(--line)}
+th{font-family:var(--f-head); font-size:.82rem; letter-spacing:.04em; text-transform:uppercase; color:var(--muted)}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600; white-space:nowrap}
+dl{margin:0 0 12px; display:grid; grid-template-columns:minmax(0,max-content) minmax(0,1fr); gap:6px 14px; max-width:68ch}
+dt{font-weight:600}
+dd{margin:0}
+.note{background:var(--chip); border-radius:8px; padding:10px 12px; font-size:.92rem; max-width:68ch}
+.src li{font-size:.9rem; overflow-wrap:anywhere}
+a{color:var(--blue)}
+.t-court{fill:var(--cline); font-family:var(--f-body)}
+.t-wood{fill:var(--ink-court); font-family:var(--f-body)}
+.ln{stroke:var(--cline); stroke-width:2; fill:none}
+@media (max-width:520px){ dl{grid-template-columns:1fr; gap:0} dd{margin-bottom:8px} }
+@media (prefers-reduced-motion:no-preference){ html{scroll-behavior:smooth} }
+</style>
+
+<div class="wrap">
+<header>
+  <h1>Materi PJOK Kelas XII</h1>
+  <p class="sub">Bola voli, bola basket, TKJI, diabetes, penyakit menular seksual, IMT dan denyut nadi, ditutup dengan kuis. Voli dan basket lengkap dengan gambar lapangan, posisi pemain, teknik, pelanggaran, dan isyarat wasit.</p>
+</header>
+<nav aria-label="Bab">
+  <a href="#voli">Bola Voli</a>
+  <a href="#basket">Bola Basket</a>
+  <a href="#tkji">TKJI</a>
+  <a href="#diabetes">Diabetes</a>
+  <a href="#pms">PMS</a>
+  <a href="#imt">IMT &amp; Nadi</a>
+  <a href="#kuis">Kuis</a>
+  <a href="#sumber">Sumber</a>
+</nav>
+
+<section id="voli">
+  <h2>Bola Voli</h2>
+  <p>Dua tim dipisah net. Tiap tim memukul bola agar jatuh di sisi lawan dan mencegah bola jatuh di sisinya sendiri. Aturan resmi mengikuti FIVB dan PBVSI.</p>
+  <p class="note">Ketuk kotak ukuran yang bergaris oranye untuk melihat gambar lapangan dan animasi ukurannya.</p>
+
+  <div class="facts">
+    <button type="button" class="fact dim" data-dim="v-court"><b>18 × 9 m</b><span>ukuran lapangan (162 m²)</span><i>Lihat gambar ›</i></button>
+    <button type="button" class="fact dim" data-dim="v-attack"><b>3 m</b><span>garis serang dari garis tengah</span><i>Lihat gambar ›</i></button>
+    <button type="button" class="fact dim" data-dim="v-net"><b>2,43 / 2,24 m</b><span>tinggi net putra / putri</span><i>Lihat gambar ›</i></button>
+    <div class="fact"><b>6 pemain</b><span>di lapangan per tim</span></div>
+    <div class="fact"><b>25 poin</b><span>per set, selisih 2 (set ke-5: 15)</span></div>
+    <div class="fact"><b>5 cm</b><span>lebar garis lapangan</span></div>
+    <button type="button" class="fact dim" data-dim="v-free"><b>min. 3 m</b><span>area bebas di sekeliling lapangan</span><i>Lihat gambar ›</i></button>
+  </div>
+
+  <h3>Gambar lapangan dan nomor posisi</h3>
+  <figure>
+    <div id="vb1"></div>
+    <figcaption>Setengah lapangan (9 × 9 m). Net ada di atas, pemain menghadap net. Baris depan: 4, 3, 2. Baris belakang: 5, 6, 1. Penservis berdiri di belakang garis belakang, dari posisi 1.</figcaption>
+  </figure>
+  <ul>
+    <li><b>Baris depan (di depan garis serang):</b> posisi 4 kiri, posisi 3 tengah, posisi 2 kanan.</li>
+    <li><b>Baris belakang:</b> posisi 5 kiri, posisi 6 tengah, posisi 1 kanan.</li>
+    <li><b>Rotasi:</b> setelah tim memenangkan hak servis dari lawan, semua pemain berpindah searah jarum jam: 2 → 1 → 6 → 5 → 4 → 3 → 2. Pemain yang masuk ke posisi 1 menjadi penservis.</li>
+    <li>Nomor posisi dipakai untuk urutan rotasi. Begitu servis dipukul, pemain bebas bergerak ke posisi mana saja di timnya.</li>
+    <li>Saat servis, pemain baris belakang tidak boleh berada lebih depan dari pemain baris depan yang sejajar dengannya (kesalahan posisi / rotation fault).</li>
+  </ul>
+
+  <h3>Contoh pembagian peran di lapangan</h3>
+  <figure>
+    <div id="vb2"></div>
+    <figcaption>Contoh susunan awal sistem 5-1 (satu tosser). Susunan ini berubah setiap rotasi, jadi hanya contoh.</figcaption>
+  </figure>
+
+  <h3>Tugas pemain</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Peran</th><th>Tugas</th></tr></thead>
+    <tbody>
+      <tr><td>Tosser / Setter</td><td>Pengatur serangan. Biasanya menerima bola kedua lalu mengumpan (set) ke spiker. Otak permainan tim.</td></tr>
+      <tr><td>Spiker / Ace / Outside hitter</td><td>Penyerang utama dari sisi kiri dan dari belakang. Memukul bola tinggi (open) dan ikut menerima servis.</td></tr>
+      <tr><td>Quicker / Middle blocker</td><td>Pemain tengah. Menyerang dengan bola cepat dan menjadi pemblok utama di depan net.</td></tr>
+      <tr><td>Universal / Opposite</td><td>Pemain serba bisa, menyerang dari sisi kanan, juga membantu blok dan mengatur bola bila perlu.</td></tr>
+      <tr><td>Libero</td><td>Pemain bertahan khusus, hanya main di baris belakang, memakai seragam beda warna. Menurut FIVB tidak boleh servis, memblok, atau menyerang bola yang berada di atas puncak net. Bisa menggantikan pemain belakang tanpa dihitung pergantian pemain.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Teknik dasar</h3>
+  <dl>
+    <dt>Servis</dt><dd>Pukulan pembuka. Jenisnya servis bawah (untuk pemula), servis atas / floating (bola melayang tanpa putaran), dan servis loncat (jump serve, paling keras). Servis harus dipukul dalam 8 detik setelah peluit wasit.</dd>
+    <dt>Passing bawah</dt><dd>Kedua lengan lurus dan dirapatkan, bola dipantulkan dengan permukaan lengan bawah. Dipakai untuk menerima servis dan smash.</dd>
+    <dt>Passing atas</dt><dd>Bola didorong dengan ujung jari di depan dahi. Dipakai untuk mengumpan (set-up) ke spiker.</dd>
+    <dt>Smash (spike)</dt><dd>Awalan, tolakan dua kaki, ayunan lengan, lalu pukulan keras ke lapangan lawan.</dd>
+    <dt>Block (bendungan)</dt><dd>Melompat dan mengangkat tangan di atas net untuk menghadang smash lawan.</dd>
+  </dl>
+
+  <h3>Teknik penyerangan</h3>
+  <ul>
+    <li><b>Smash lurus (line):</b> bola diarahkan lurus sejajar sisi lapangan.</li>
+    <li><b>Smash silang (cross):</b> bola diarahkan menyilang ke sudut lawan.</li>
+    <li><b>Tip / dink:</b> bola ditempelkan pelan dengan ujung jari ke area kosong di balik blok.</li>
+    <li><b>Quick:</b> bola set rendah dan cepat ke pemain tengah sebelum blok lawan sempat siap.</li>
+    <li><b>Serangan belakang (back attack):</b> pemain baris belakang melompat dari belakang garis serang.</li>
+    <li><b>Kombinasi serangan:</b> beberapa spiker menyerang bersamaan dari titik berbeda untuk mengecoh blok.</li>
+  </ul>
+
+  <h3>Teknik pertahanan</h3>
+  <ul>
+    <li><b>Blok tunggal, ganda, atau tiga orang:</b> semakin banyak pemblok, semakin lebar celah yang tertutup.</li>
+    <li><b>Pertahanan lapangan (floor defense):</b> menyelamatkan bola yang lolos blok dengan passing bawah, gulingan (roll), atau tiarap (sprawl).</li>
+    <li><b>Cover blok:</b> pemain di belakang pemblok menjaga bola pantulan dari blok.</li>
+    <li><b>Formasi penerimaan servis:</b> misalnya formasi W (5 penerima) atau U (4 penerima), supaya semua area aman dan penerima tidak saling bertabrakan.</li>
+  </ul>
+
+  <h3>Pelanggaran dan isyarat wasit</h3>
+  <p>Wasit memberi isyarat dengan gerakan tangan setelah meniup peluit. Berikut deskripsi singkatnya. Detail gerakan sebaiknya kamu cek juga lewat video atau praktik di kelas.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Pelanggaran</th><th>Arti</th><th>Isyarat</th></tr></thead>
+    <tbody>
+      <tr><td>Bola keluar (out)</td><td>Bola jatuh di luar garis atau menyentuh benda di luar lapangan.</td><td>Kedua lengan ditekuk ke atas, telapak menghadap kepala.</td></tr>
+      <tr><td>Bola masuk (in)</td><td>Bola jatuh di dalam garis atau tepat di garis.</td><td>Lengan lurus menunjuk ke lantai lapangan.</td></tr>
+      <tr><td>Empat sentuhan</td><td>Satu tim menyentuh bola lebih dari tiga kali (blok tidak dihitung).</td><td>Empat jari terangkat.</td></tr>
+      <tr><td>Sentuhan ganda (double contact)</td><td>Satu pemain menyentuh bola dua kali berturut-turut.</td><td>Dua jari terangkat.</td></tr>
+      <tr><td>Lift / catch</td><td>Bola tertahan atau terlempar, tidak terpantul bersih.</td><td>Lengan lurus ke depan, telapak menghadap atas lalu digerakkan ke atas.</td></tr>
+      <tr><td>Menyentuh net</td><td>Pemain menyentuh net saat bermain bola dan mengganggu permainan.</td><td>Menunjuk net di sisi tim yang melanggar.</td></tr>
+      <tr><td>Melewati net / garis tengah</td><td>Menyentuh bola atau lawan di ruang lawan sebelum atau saat serangan lawan, atau menginjak ruang lawan sepenuhnya.</td><td>Telapak tangan di atas net, atau menunjuk garis tengah.</td></tr>
+      <tr><td>Salah posisi / rotasi</td><td>Urutan rotasi atau posisi saat servis salah.</td><td>Telunjuk diputar melingkar.</td></tr>
+      <tr><td>Serangan tidak sah</td><td>Libero atau pemain belakang menyerang bola yang berada di atas net dari depan garis serang.</td><td>Tangan di atas net, telapak menghadap bawah.</td></tr>
+      <tr><td>Kesalahan ganda</td><td>Kedua tim melanggar bersamaan, bola diulang.</td><td>Dua ibu jari terangkat ke atas.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Istilah penting</h3>
+  <dl>
+    <dt>Ace</dt><dd>Servis yang langsung menghasilkan poin.</dd>
+    <dt>Rally point</dt><dd>Sistem poin: setiap bola mati menghasilkan satu poin untuk salah satu tim.</dd>
+    <dt>Side out</dt><dd>Perpindahan hak servis ke tim lawan.</dd>
+    <dt>Set</dt><dd>Umpan ke spiker. Juga berarti satu babak permainan.</dd>
+    <dt>Dig</dt><dd>Menyelamatkan bola smash lawan.</dd>
+    <dt>Kill</dt><dd>Serangan yang langsung menjadi poin.</dd>
+    <dt>Free ball</dt><dd>Bola mudah yang dikembalikan lawan tanpa serangan keras.</dd>
+    <dt>Antena</dt><dd>Tongkat di tepi net (panjang 1,80 m) yang menandai batas bola menyeberang net.</dd>
+    <dt>Change of court</dt><dd>Pertukaran sisi lapangan antar set.</dd>
+    <dt>Deciding set</dt><dd>Set penentu (set ke-5).</dd>
+    <dt>FIVB / PBVSI</dt><dd>Induk organisasi voli dunia / Indonesia.</dd>
+  </dl>
+  <p class="note">Bola voli: keliling 65 sampai 67 cm, berat 260 sampai 280 gram. Net: panjang sekitar 9,5 m dan lebar 1 m. Area bebas di sekeliling lapangan minimal 3 m.</p>
+</section>
+
+<section id="basket">
+  <h2>Bola Basket</h2>
+  <p>Dua tim berlomba memasukkan bola ke ring lawan dan mencegah lawan mencetak angka. Aturan di bawah mengacu pada standar FIBA, yang dipakai di Indonesia.</p>
+  <p class="note">Ketuk kotak ukuran yang bergaris oranye untuk melihat gambar lapangan dan animasi ukurannya.</p>
+
+  <div class="facts">
+    <button type="button" class="fact dim" data-dim="b-court"><b>28 × 15 m</b><span>ukuran lapangan FIBA</span><i>Lihat gambar ›</i></button>
+    <button type="button" class="fact dim" data-dim="b-ring"><b>3,05 m</b><span>tinggi ring dari lantai</span><i>Lihat gambar ›</i></button>
+    <button type="button" class="fact dim" data-dim="b-three"><b>6,75 m</b><span>garis tiga angka dari ring</span><i>Lihat gambar ›</i></button>
+    <div class="fact"><b>5 pemain</b><span>di lapangan per tim</span></div>
+    <div class="fact"><b>4 × 10 menit</b><span>waktu bermain FIBA</span></div>
+    <div class="fact"><b>24 detik</b><span>batas waktu menyerang</span></div>
+    <button type="button" class="fact dim" data-dim="b-key"><b>4,9 × 5,8 m</b><span>daerah kunci (key / paint)</span><i>Lihat gambar ›</i></button>
+    <button type="button" class="fact dim" data-dim="b-circle"><b>3,6 m</b><span>diameter lingkaran tengah</span><i>Lihat gambar ›</i></button>
+  </div>
+
+  <h3>Gambar lapangan</h3>
+  <figure>
+    <div id="bb1"></div>
+    <figcaption>Lapangan basket FIBA (tampak atas). Ring ada di kedua ujung. Garis tiga angka berbentuk lengkung, dan garis lurus di dekat sisi lapangan.</figcaption>
+  </figure>
+  <dl>
+    <dt>Garis tengah dan lingkaran tengah</dt><dd>Lingkaran berdiameter 3,6 m, tempat lompat bola (jump ball / tip-off) untuk memulai permainan.</dd>
+    <dt>Daerah kunci (key / paint)</dt><dd>Persegi panjang di bawah ring, lebar 4,9 m dan panjang 5,8 m dari garis akhir. Penyerang tidak boleh diam di sini lebih dari 3 detik.</dd>
+    <dt>Garis lemparan bebas</dt><dd>5,8 m dari garis akhir. Pelempar berdiri di sini saat free throw.</dd>
+    <dt>Garis tiga angka</dt><dd>Tembakan dari luar garis ini bernilai 3. Jaraknya 6,75 m dari ring, dan 6,60 m di dekat sudut (corner).</dd>
+    <dt>Ring dan papan pantul</dt><dd>Ring setinggi 3,05 m dengan diameter dalam 45 cm. Papan pantul 1,80 × 1,05 m.</dd>
+    <dt>Garis</dt><dd>Semua garis lebar 5 cm.</dd>
+    <dt>Nilai tembakan</dt><dd>Lemparan bebas = 1, tembakan dari dalam garis tiga angka = 2, dari luar garis = 3.</dd>
+  </dl>
+  <p class="note">Standar NBA sedikit berbeda: lapangan 28,65 × 15,24 m dan garis tiga angka sampai 7,24 m. Di sekolah, jarak garis tiga angka kadang mengikuti ukuran lapangan yang tersedia.</p>
+
+  <h3>Posisi pemain</h3>
+  <figure>
+    <div id="bb2"></div>
+    <figcaption>Contoh letak lima posisi saat menyerang ke ring di kiri. Formasi sebenarnya bergerak dan berubah sesuai strategi.</figcaption>
+  </figure>
+  <div class="scroll"><table>
+    <thead><tr><th>Posisi</th><th>Tugas</th></tr></thead>
+    <tbody>
+      <tr><td>1. Point guard (PG)</td><td>Pengatur serangan dan pembawa bola dari area pertahanan sendiri. Pandai menggiring dan mengumpan, memimpin permainan.</td></tr>
+      <tr><td>2. Shooting guard (SG)</td><td>Penembak utama dari jarak menengah dan jauh, termasuk tiga angka.</td></tr>
+      <tr><td>3. Small forward (SF)</td><td>Pemain serba bisa. Menyerang dari sayap, menembak, dan menembus ke ring.</td></tr>
+      <tr><td>4. Power forward (PF)</td><td>Bermain dekat ring, kuat merebut rebound, menembak dari area post.</td></tr>
+      <tr><td>5. Center (C)</td><td>Pemain tertinggi, menjaga area bawah ring, rebound, blok tembakan, dan mencetak angka dari dekat ring.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Teknik dasar</h3>
+  <dl>
+    <dt>Dribble (menggiring)</dt><dd>Memantulkan bola ke lantai dengan satu tangan. Bola dilindungi dengan badan, pandangan ke depan.</dd>
+    <dt>Passing (mengoper)</dt><dd>Chest pass (setinggi dada), bounce pass (memantul di lantai), overhead pass (dari atas kepala), dan baseball pass (jarak jauh).</dd>
+    <dt>Shooting (menembak)</dt><dd>Set shot, jump shot, lay-up (tembakan dekat ring sambil melangkah dan melompat), dan free throw.</dd>
+    <dt>Pivot</dt><dd>Berputar dengan satu kaki sebagai poros yang tidak boleh bergeser.</dd>
+    <dt>Rebound</dt><dd>Merebut bola pantul dari ring atau papan setelah tembakan gagal.</dd>
+    <dt>Triple threat</dt><dd>Posisi siap saat menerima bola: bisa menembak, mengoper, atau menggiring.</dd>
+  </dl>
+
+  <h3>Teknik penyerangan</h3>
+  <ul>
+    <li><b>Fast break:</b> serangan balik cepat setelah merebut bola, sebelum lawan siap bertahan.</li>
+    <li><b>Give and go:</b> mengoper lalu langsung bergerak ke ring untuk menerima bola kembali.</li>
+    <li><b>Screen / pick and roll:</b> rekan menghalangi lawan (screen), lalu berputar ke ring (roll) untuk menerima bola.</li>
+    <li><b>Post up:</b> bermain membelakangi ring dekat area kunci.</li>
+    <li><b>Penetrasi (drive):</b> menggiring menembus pertahanan ke arah ring.</li>
+    <li><b>Serangan set (set play):</b> pola gerak yang sudah dilatih tim.</li>
+  </ul>
+
+  <h3>Teknik pertahanan</h3>
+  <ul>
+    <li><b>Man to man:</b> tiap pemain menjaga satu lawan.</li>
+    <li><b>Zone defense:</b> tiap pemain menjaga wilayah, misalnya 2-3, 3-2, atau 2-1-2.</li>
+    <li><b>Full court press:</b> menekan pemain lawan sejak dari area mereka sendiri.</li>
+    <li><b>Teknik dasar bertahan:</b> kuda-kuda rendah (defensive stance), geser kaki tanpa menyilang, tangan aktif untuk mencuri (steal) atau memblok.</li>
+  </ul>
+
+  <h3>Pelanggaran (violation)</h3>
+  <p>Violation adalah kesalahan aturan permainan. Hukumannya bola diberikan ke lawan lewat lemparan ke dalam.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Pelanggaran</th><th>Arti</th><th>Isyarat</th></tr></thead>
+    <tbody>
+      <tr><td>Travelling / walking</td><td>Membawa bola lebih dari dua langkah tanpa dribble, atau menggeser kaki poros.</td><td>Kedua kepalan diputar melingkar di depan dada.</td></tr>
+      <tr><td>Double dribble</td><td>Mulai dribble lagi setelah bola dipegang dua tangan, atau dribble dengan dua tangan bersamaan.</td><td>Kedua telapak tangan digerakkan naik turun seperti memantulkan bola.</td></tr>
+      <tr><td>Carrying</td><td>Telapak tangan berada di bawah atau di samping bola saat dribble.</td><td>Telapak tangan diputar setengah lingkaran.</td></tr>
+      <tr><td>3 detik</td><td>Penyerang diam di daerah kunci lebih dari 3 detik.</td><td>Lengan lurus menunjuk, tiga jari terangkat.</td></tr>
+      <tr><td>5 detik</td><td>Menahan bola lebih dari 5 detik saat dijaga ketat atau saat lemparan ke dalam.</td><td>Lima jari terangkat.</td></tr>
+      <tr><td>8 detik</td><td>Tim tidak membawa bola melewati garis tengah dalam 8 detik.</td><td>Delapan jari terangkat.</td></tr>
+      <tr><td>24 detik</td><td>Tim tidak melepas tembakan yang mengenai ring dalam 24 detik.</td><td>Tangan menyentuh bahu.</td></tr>
+      <tr><td>Backcourt</td><td>Bola dibawa kembali ke area belakang setelah melewati garis tengah.</td><td>Gerakan lengan menunjuk ke area belakang.</td></tr>
+      <tr><td>Goaltending</td><td>Menyentuh bola saat sedang turun ke ring atau sudah di atas ring.</td><td>Satu tangan menunjuk lurus ke bawah.</td></tr>
+      <tr><td>Bola keluar (out)</td><td>Bola atau pemain menyentuh garis atau lantai di luar lapangan.</td><td>Lengan lurus menunjuk arah sisi lapangan.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Pelanggaran perorangan (foul)</h3>
+  <p>Foul adalah kontak badan yang tidak sah atau perilaku tidak sportif. Pemain yang melakukan 5 foul dikeluarkan dari pertandingan (foul out).</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Foul</th><th>Arti</th><th>Isyarat</th></tr></thead>
+    <tbody>
+      <tr><td>Personal foul</td><td>Kontak badan yang tidak sah, misalnya memegang, menyenggol, atau memukul tangan.</td><td>Satu kepalan diangkat ke atas, lalu wasit menunjuk pelanggar dan arah bola.</td></tr>
+      <tr><td>Pushing</td><td>Mendorong lawan.</td><td>Kedua tangan didorong ke depan seperti mendorong.</td></tr>
+      <tr><td>Holding</td><td>Menahan atau memegang lawan.</td><td>Satu tangan memegang pergelangan tangan lain.</td></tr>
+      <tr><td>Blocking</td><td>Menghalangi gerak lawan yang berjalan dengan badan.</td><td>Kedua tangan di pinggang.</td></tr>
+      <tr><td>Charging</td><td>Penyerang menabrak pemain bertahan yang sudah berdiri diam.</td><td>Kepalan tangan kanan memukul telapak kiri.</td></tr>
+      <tr><td>Technical foul</td><td>Pelanggaran sikap: protes berlebihan, kata kasar, tingkah tidak sopan.</td><td>Kedua tangan membentuk huruf T.</td></tr>
+      <tr><td>Team foul</td><td>Jumlah foul satu tim. Setelah tim melakukan 5 foul dalam satu kuarter, lawan mendapat lemparan bebas.</td><td>Dicatat di papan skor.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Isyarat angka setelah foul: wasit menunjukkan jumlah jari sesuai jumlah lemparan bebas (1, 2, atau 3). Isyarat di atas hanya deskripsi singkat, jadi cocokkan dengan peragaan guru atau video.</p>
+
+  <h3>Istilah penting</h3>
+  <dl>
+    <dt>Tip-off / jump ball</dt><dd>Lemparan bola ke atas oleh wasit untuk memulai permainan.</dd>
+    <dt>Lay-up</dt><dd>Tembakan dekat ring sambil melompat setelah melangkah.</dd>
+    <dt>Dunk</dt><dd>Memasukkan bola ke ring dengan menekan dari atas.</dd>
+    <dt>Assist</dt><dd>Umpan yang langsung menghasilkan angka.</dd>
+    <dt>Steal</dt><dd>Merebut bola dari lawan.</dd>
+    <dt>Block</dt><dd>Menepis tembakan lawan.</dd>
+    <dt>Turnover</dt><dd>Kehilangan bola ke lawan karena kesalahan.</dd>
+    <dt>Rebound</dt><dd>Bola pantul yang direbut. Ada offensive dan defensive rebound.</dd>
+    <dt>Free throw</dt><dd>Lemparan bebas dari garis lemparan bebas, bernilai 1.</dd>
+    <dt>Time out</dt><dd>Jeda permainan yang diminta pelatih.</dd>
+    <dt>Overtime</dt><dd>Perpanjangan waktu 5 menit bila skor sama di akhir kuarter ke-4.</dd>
+    <dt>Perimeter</dt><dd>Area di sekitar garis tiga angka.</dd>
+    <dt>FIBA / Perbasi</dt><dd>Induk organisasi basket dunia / Indonesia.</dd>
+  </dl>
+  <p class="note">Satu tim terdiri dari 12 pemain: 5 di lapangan, sisanya cadangan, dan pergantian pemain tidak dibatasi jumlahnya. Dipimpin wasit (referee), umpire, dan petugas meja (pencatat skor).</p>
+</section>
+
+<section id="tkji">
+  <h2>TKJI (Tes Kesegaran Jasmani Indonesia)</h2>
+  <p>TKJI adalah rangkaian lima tes untuk mengukur kesegaran jasmani. Soalnya dibagi menurut kelompok umur, dan untuk kelas XII dipakai kelompok umur 16 sampai 19 tahun. Hasil kelima tes diberi nilai 1 sampai 5, dijumlahkan, lalu dicocokkan dengan klasifikasi.</p>
+
+  <h3>Lima butir tes dan yang diukur</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Tes</th><th>Yang diukur</th><th>Cara singkat</th></tr></thead>
+    <tbody>
+      <tr><td>1. Lari 60 m</td><td>Kecepatan</td><td>Start di belakang garis. Aba-aba "Siap" lalu "Ya", lari secepatnya sampai garis akhir. Waktu dicatat dalam detik, satu angka desimal.</td></tr>
+      <tr><td>2. Gantung angkat tubuh (putra) / gantung siku tekuk (putri)</td><td>Kekuatan dan daya tahan otot lengan dan bahu</td><td>Putra: bergantung di palang dengan genggaman selebar bahu, angkat tubuh sampai dagu melewati palang lalu turun. Hitung jumlah angkatan benar dalam 60 detik. Putri: bergantung dengan siku tertekuk dan dagu di atas palang selama mungkin. Catat lama bertahan dalam detik.</td></tr>
+      <tr><td>3. Baring duduk 60 detik</td><td>Kekuatan dan daya tahan otot perut</td><td>Berbaring telentang, lutut ditekuk 90°, tangan di samping telinga, pergelangan kaki dipegang teman. Bangun sampai kedua siku menyentuh paha, lalu kembali. Hitung jumlah gerakan benar dalam 60 detik.</td></tr>
+      <tr><td>4. Loncat tegak</td><td>Daya ledak (power) otot tungkai</td><td>Ujung jari diberi kapur, berdiri menyamping dinding berskala. Tandai jangkauan berdiri, lalu loncat setinggi mungkin dan tandai lagi. Tiga kali percobaan, ambil selisih terbaik dalam cm.</td></tr>
+      <tr><td>5. Lari 1200 m (putra) / 1000 m (putri)</td><td>Daya tahan jantung dan paru</td><td>Start di belakang garis dengan bendera. Waktu dicatat dari bendera diturunkan sampai pelari melewati garis akhir (menit dan detik).</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Tes dilakukan berurutan seperti daftar di atas, dengan pemanasan dulu. Tes diulang jika ada start curang, pelari tidak sampai garis akhir, atau terganggu pelari lain. Skor 0 jika tes tidak dapat dilakukan.</p>
+
+  <h3>Tabel nilai usia 16 sampai 19 tahun: putra</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Nilai</th><th>Lari 60 m</th><th>Gantung angkat tubuh</th><th>Baring duduk</th><th>Loncat tegak</th><th>Lari 1200 m</th></tr></thead>
+    <tbody>
+      <tr><td>5</td><td>≤ 7,2"</td><td>≥ 19</td><td>≥ 41</td><td>≥ 73 cm</td><td>≤ 3'14"</td></tr>
+      <tr><td>4</td><td>7,3" – 8,3"</td><td>14 – 18</td><td>30 – 40</td><td>60 – 72 cm</td><td>3'15" – 4'25"</td></tr>
+      <tr><td>3</td><td>8,4" – 9,6"</td><td>9 – 13</td><td>21 – 29</td><td>50 – 59 cm</td><td>4'26" – 5'12"</td></tr>
+      <tr><td>2</td><td>9,7" – 11,0"</td><td>5 – 8</td><td>10 – 20</td><td>39 – 49 cm</td><td>5'13" – 6'33"</td></tr>
+      <tr><td>1</td><td>≥ 11,1"</td><td>0 – 4</td><td>0 – 9</td><td>≤ 38 cm</td><td>≥ 6'34"</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Tabel nilai usia 16 sampai 19 tahun: putri</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Nilai</th><th>Lari 60 m</th><th>Gantung siku tekuk</th><th>Baring duduk</th><th>Loncat tegak</th><th>Lari 1000 m</th></tr></thead>
+    <tbody>
+      <tr><td>5</td><td>≤ 8,4"</td><td>≥ 41"</td><td>≥ 28</td><td>≥ 50 cm</td><td>≤ 3'52"</td></tr>
+      <tr><td>4</td><td>8,5" – 9,8"</td><td>22" – 40"</td><td>20 – 27</td><td>39 – 49 cm</td><td>3'53" – 4'56"</td></tr>
+      <tr><td>3</td><td>9,9" – 11,4"</td><td>10" – 21"</td><td>10 – 19</td><td>31 – 38 cm</td><td>4'57" – 5'58"</td></tr>
+      <tr><td>2</td><td>11,5" – 13,4"</td><td>3" – 9"</td><td>3 – 9</td><td>23 – 30 cm</td><td>5'59" – 7'23"</td></tr>
+      <tr><td>1</td><td>≥ 13,5"</td><td>0" – 2"</td><td>0 – 2</td><td>≤ 22 cm</td><td>≥ 7'24"</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Pada salah satu sumber, batas baring duduk putri nilai 4 tertulis 20 sampai 28 sehingga tumpang tindih dengan nilai 5. Di tabel ini saya tulis 20 sampai 27. Kalau gurumu punya tabel resmi, ikuti tabel dari guru.</p>
+
+  <h3>Klasifikasi kesegaran jasmani</h3>
+  <p>Jumlahkan kelima nilai (total 5 sampai 25).</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Jumlah nilai</th><th>Klasifikasi</th></tr></thead>
+    <tbody>
+      <tr><td>22 – 25</td><td>Baik sekali (BS)</td></tr>
+      <tr><td>18 – 21</td><td>Baik (B)</td></tr>
+      <tr><td>14 – 17</td><td>Sedang (S)</td></tr>
+      <tr><td>10 – 13</td><td>Kurang (K)</td></tr>
+      <tr><td>5 – 9</td><td>Kurang sekali (KS)</td></tr>
+    </tbody>
+  </table></div>
+  <p><b>Contoh hitung (putra):</b> lari 60 m 8,0" (nilai 4), gantung angkat tubuh 10 kali (3), baring duduk 32 kali (4), loncat tegak 55 cm (3), lari 1200 m 4'40" (2). Jumlahnya 4 + 3 + 4 + 3 + 2 = 16, jadi klasifikasinya Sedang.</p>
+</section>
+
+<section id="diabetes">
+  <h2>Diabetes</h2>
+  <p>Diabetes melitus adalah penyakit kronis dengan kadar gula darah (glukosa) terlalu tinggi. Gula darah diatur oleh insulin, hormon yang dibuat pankreas. Pada diabetes, insulin kurang atau tidak bekerja dengan baik, sehingga gula menumpuk di darah dan tidak masuk ke sel sebagai energi.</p>
+
+  <h3>Jenis diabetes</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Jenis</th><th>Penjelasan</th></tr></thead>
+    <tbody>
+      <tr><td>Tipe 1</td><td>Pankreas tidak menghasilkan cukup insulin. Terkait genetik dan sistem imun, bisa muncul sejak anak dan tidak dapat dicegah. Penderita membutuhkan insulin seumur hidup.</td></tr>
+      <tr><td>Tipe 2</td><td>Kerja insulin terganggu (resistensi insulin). Paling banyak dialami, sangat berkaitan dengan gaya hidup: berat badan berlebih, kurang gerak, dan pola makan tinggi gula.</td></tr>
+      <tr><td>Gestasional</td><td>Diabetes yang muncul saat kehamilan dan biasanya membaik setelah melahirkan, tetapi meningkatkan risiko diabetes di kemudian hari.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Gejala</h3>
+  <ul>
+    <li>Sering haus (polidipsia), sering lapar (polifagia), dan sering buang air kecil, termasuk di malam hari atau mengompol pada anak (poliuria).</li>
+    <li>Berat badan turun drastis tanpa sebab yang jelas.</li>
+    <li>Mudah lelah, mudah marah, penglihatan kabur.</li>
+    <li>Luka sulit sembuh dan sering kesemutan.</li>
+  </ul>
+  <p class="note">Diagnosis hanya bisa dipastikan lewat pemeriksaan darah oleh tenaga kesehatan. Sebagai gambaran, gula darah puasa 126 mg/dL atau lebih termasuk kriteria diabetes, sedangkan di bawah 100 mg/dL normal.</p>
+
+  <h3>Faktor risiko diabetes tipe 2</h3>
+  <ul>
+    <li>Obesitas, terutama lemak di perut.</li>
+    <li>Kurang aktivitas fisik.</li>
+    <li>Sering makan dan minum manis, tinggi lemak, dan rendah serat.</li>
+    <li>Ada riwayat diabetes di keluarga.</li>
+    <li>Bertambahnya usia, tekanan darah tinggi, dan merokok.</li>
+  </ul>
+
+  <h3>Komplikasi jika gula darah tidak terkontrol</h3>
+  <ul>
+    <li>Penyakit jantung dan stroke.</li>
+    <li>Gagal ginjal.</li>
+    <li>Kerusakan mata (retinopati) hingga kebutaan.</li>
+    <li>Kerusakan saraf dan luka kaki yang sulit sembuh, bisa berujung amputasi.</li>
+    <li>Hipoglikemia (gula darah terlalu rendah): gemetar, keringat dingin, lemas, pingsan.</li>
+  </ul>
+
+  <h3>Pencegahan dan pengelolaan</h3>
+  <ul>
+    <li><b>Gizi seimbang:</b> batasi gula, garam, dan lemak. Perbanyak sayur, buah, dan serat. Kurangi minuman manis.</li>
+    <li><b>Aktivitas fisik teratur:</b> jalan cepat, bersepeda, renang, atau olahraga lain sekitar 150 menit per minggu dengan intensitas sedang.</li>
+    <li><b>Jaga berat badan ideal:</b> berat badan ideal membantu mencegah diabetes tipe 2.</li>
+    <li><b>Periksa rutin:</b> deteksi dini penyakit tidak menular di Posbindu, ideal sebulan sekali. Kasus yang dicurigai dirujuk ke fasilitas kesehatan.</li>
+    <li><b>Tidak merokok</b> dan tidur cukup.</li>
+    <li><b>Pengobatan:</b> penderita mengikuti terapi dari dokter (obat atau insulin), mengatur makan, dan mengontrol gula darah.</li>
+  </ul>
+  <p class="note">Olahraga membantu tubuh memakai gula darah dan membuat insulin bekerja lebih baik. Penderita diabetes yang berolahraga perlu berkonsultasi dengan dokter dan membawa makanan manis untuk berjaga-jaga bila gula darah turun.</p>
+</section>
+
+<section id="pms">
+  <h2>Penyakit Menular Seksual (PMS)</h2>
+  <p>PMS kini lebih sering disebut infeksi menular seksual (IMS), karena infeksi bisa terjadi tanpa gejala penyakit. IMS menyebar lewat darah, air mani, cairan vagina, atau cairan tubuh lain, terutama lewat hubungan seksual (oral, anal, atau genital) dengan pasangan yang terinfeksi.</p>
+
+  <h3>Jenis berdasarkan penyebab</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Penyakit</th><th>Penyebab</th><th>Gambaran</th></tr></thead>
+    <tbody>
+      <tr><td>Sifilis (raja singa)</td><td>Bakteri</td><td>Luka tidak nyeri di area kelamin atau mulut, lalu ruam. Jika dibiarkan bisa merusak jantung, pembuluh darah, dan otak. Bisa diobati dengan antibiotik.</td></tr>
+      <tr><td>Gonore (kencing nanah)</td><td>Bakteri</td><td>Nyeri saat buang air kecil, keluar cairan atau nanah dari kelamin. Bisa diobati.</td></tr>
+      <tr><td>Klamidia</td><td>Bakteri</td><td>Sering tanpa gejala, tetapi bisa menyebabkan gangguan kesuburan. Bisa diobati.</td></tr>
+      <tr><td>Herpes genital</td><td>Virus</td><td>Lepuh atau luka nyeri di area kelamin, bisa kambuh berulang. Tidak sembuh total, tetapi gejalanya bisa dikendalikan.</td></tr>
+      <tr><td>HPV</td><td>Virus</td><td>Kutil kelamin, dan beberapa tipe berkaitan dengan kanker serviks. Ada vaksin pencegahan.</td></tr>
+      <tr><td>HIV / AIDS</td><td>Virus</td><td>Merusak sistem kekebalan tubuh. Belum bisa disembuhkan, tetapi obat ARV menekan jumlah virus sehingga penderita bisa hidup sehat dan panjang umur.</td></tr>
+      <tr><td>Hepatitis B</td><td>Virus</td><td>Menyerang hati. Ada vaksin pencegahan.</td></tr>
+      <tr><td>Trikomoniasis</td><td>Parasit</td><td>Gatal dan keluar cairan dari kelamin. Bisa diobati.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Cara penularan</h3>
+  <ul>
+    <li>Hubungan seksual tanpa pelindung, terutama bergonta-ganti pasangan.</li>
+    <li>Darah: berbagi jarum suntik, alat tato atau tindik yang tidak steril, atau transfusi darah yang tidak diperiksa.</li>
+    <li>Dari ibu ke anak saat hamil, melahirkan, atau menyusui (HIV).</li>
+  </ul>
+  <p class="note"><b>Tidak menular</b> lewat bersalaman, berpelukan, makan atau minum bersama, memakai toilet yang sama, kolam renang, atau gigitan nyamuk. Penderita tidak boleh dijauhi atau didiskriminasi.</p>
+
+  <h3>Gejala</h3>
+  <p>Gejala umum adalah gatal, keluar cairan dari penis atau vagina, nyeri saat buang air kecil, serta ruam atau luka di area kelamin atau mulut. Banyak IMS tidak menimbulkan gejala sama sekali, jadi seseorang bisa menularkan tanpa tahu.</p>
+
+  <h3>Akibat jika tidak diobati</h3>
+  <ul>
+    <li>Infeksi menyebar ke organ lain, misalnya sifilis ke jantung dan otak.</li>
+    <li>Pada perempuan: radang panggul, gangguan kesuburan, dan kehamilan di luar rahim.</li>
+    <li>Pada laki-laki: penyempitan saluran kemih dan peradangan saluran sperma.</li>
+    <li>HPV berkaitan dengan kanker serviks. HIV melemahkan kekebalan tubuh dan memicu infeksi berat serta kanker tertentu.</li>
+  </ul>
+
+  <h3>Pencegahan</h3>
+  <dl>
+    <dt>A: Abstinence</dt><dd>Tidak berhubungan seksual sebelum menikah.</dd>
+    <dt>B: Be faithful</dt><dd>Setia pada satu pasangan.</dd>
+    <dt>C: Condom</dt><dd>Bagi yang berisiko, pakai kondom dengan benar setiap berhubungan.</dd>
+    <dt>D: Drugs</dt><dd>Jauhi narkoba, terutama yang disuntik, dan jangan berbagi jarum.</dd>
+    <dt>E: Education</dt><dd>Cari informasi yang benar dan edukasi dari tenaga kesehatan.</dd>
+  </dl>
+  <ul>
+    <li>Vaksinasi HPV dan hepatitis B.</li>
+    <li>Periksa dan obati sedini mungkin bila ada gejala atau pernah berisiko, dan beritahu pasangan agar ikut diobati.</li>
+    <li>Hindari pergaulan bebas, pengaruh teman yang buruk, dan situasi yang berisiko.</li>
+    <li>Tidak memakai alat pribadi bergantian bila bisa terkena darah (pisau cukur, jarum).</li>
+  </ul>
+  <p class="note">Bila merasa berisiko atau ada gejala, periksa ke puskesmas atau layanan kesehatan terdekat. Ada layanan konseling dan tes HIV yang menjaga kerahasiaan pasien.</p>
+</section>
+
+<section id="imt">
+  <style>
+    :root{ --vfree:#8fb7e0 }
+    @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --vfree:#173a60 } }
+    :root[data-theme="dark"]{ --vfree:#173a60 }
+    button.fact{font:inherit; color:inherit; text-align:left; cursor:pointer; width:100%}
+    .fact.dim{border:1.5px dashed var(--accent)}
+    .fact.dim:hover{background:var(--chip)}
+    .fact.dim:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+    .fact i{display:block; font-style:normal; font-size:.78rem; font-weight:600; color:var(--accent); margin-top:2px}
+    .calc{background:var(--card); border:1px solid var(--line); border-radius:8px; padding:14px; margin:10px 0 16px}
+    .calc .row{display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px; margin-bottom:12px}
+    .calc label{display:block; font-size:.85rem; color:var(--muted); min-width:0}
+    .calc input,.calc select{display:block; width:100%; font:inherit; color:var(--fg); background:var(--bg); border:1px solid var(--line); border-radius:8px; padding:8px 10px; margin-top:4px}
+    .calc input:focus-visible,.calc select:focus-visible{outline:2px solid var(--accent); outline-offset:1px}
+    .calcout{margin-top:12px; font-size:.95rem}
+    .calcout .big{font-family:var(--f-head); font-weight:700; font-size:1.5rem; color:var(--accent); font-variant-numeric:tabular-nums}
+    .calcout dl{margin:8px 0 0}
+    .formula{font-family:var(--f-head); background:var(--chip); border-radius:8px; padding:10px 12px; margin:0 0 12px; max-width:68ch; overflow-x:auto}
+    .mback{position:fixed; inset:0; background:rgba(8,12,20,.62); display:flex; align-items:center; justify-content:center; z-index:50; padding-block:max(16px, env(safe-area-inset-top,0px)) max(16px, env(safe-area-inset-bottom,0px)); padding-left:max(16px, env(safe-area-inset-left,0px)); padding-right:max(16px, env(safe-area-inset-right,0px))}
+    .modal{background:var(--card); color:var(--fg); border-radius:12px; width:min(680px,100%); max-height:100%; overflow:auto; padding:16px; box-shadow:0 12px 40px rgba(0,0,0,.35)}
+    .modal h3{margin:0 0 10px}
+    .mfig svg{display:block; width:100%; height:auto; max-height:58vh; border-radius:8px; background:var(--card); border:1px solid var(--line)}
+    .modal p{margin:10px 0 0}
+    .mbtns{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+    .qbtn.alt{background:var(--chip); color:var(--fg)}
+    .du,.dl{fill:none; stroke-linecap:round; stroke-dasharray:1; stroke-dashoffset:1; animation:ddraw .9s ease-out forwards; animation-delay:var(--d,0s)}
+    .du{stroke:#000; stroke-opacity:.45; stroke-width:8}
+    .dl{stroke:#ffd23f; stroke-width:4}
+    .dh{fill:#ffd23f; stroke:#000; stroke-opacity:.45; stroke-width:1; opacity:0; animation:dfade .3s ease forwards; animation-delay:calc(var(--d,0s) + .8s)}
+    .dt{opacity:0; animation:dfade .4s ease forwards; animation-delay:var(--d,0s); font-family:var(--f-head); font-weight:700; fill:#fff; stroke:#000; stroke-width:4px; stroke-linejoin:round; paint-order:stroke}
+    .tl{font-family:var(--f-body); font-weight:600; fill:#fff; stroke:#000; stroke-width:3px; stroke-linejoin:round; paint-order:stroke}
+    .gl{stroke:var(--muted); stroke-width:1.5; stroke-dasharray:5 5; fill:none}
+    .hl{animation:dpulse 1.1s ease-in-out infinite alternate}
+    .hls{fill:none; stroke:#ffd23f; stroke-width:4; animation:dpulse2 1.1s ease-in-out infinite alternate}
+    @keyframes ddraw{to{stroke-dashoffset:0}}
+    @keyframes dfade{to{opacity:1}}
+    @keyframes dpulse{from{fill-opacity:.06}to{fill-opacity:.38}}
+    @keyframes dpulse2{from{stroke-opacity:.35}to{stroke-opacity:1}}
+    @media (prefers-reduced-motion:reduce){
+      .du,.dl{animation:none; stroke-dashoffset:0}
+      .dh,.dt{animation:none; opacity:1}
+      .hl{animation:none; fill-opacity:.25}
+      .hls{animation:none}
+    }
+  </style>
+  <h2>IMT, Denyut Nadi, dan Berat Badan Ideal</h2>
+  <p>Tiga ukuran sederhana untuk menilai kebugaran dan status gizi. Di tiap bagian ada kalkulator yang bisa kamu coba dengan data sendiri.</p>
+
+  <h3>Indeks massa tubuh (IMT)</h3>
+  <p>IMT menunjukkan apakah berat badan sesuai dengan tinggi badan.</p>
+  <div class="formula">IMT = berat badan (kg) ÷ [tinggi badan (m) × tinggi badan (m)]</div>
+  <div class="scroll"><table>
+    <thead><tr><th>Kategori (Kemenkes)</th><th>IMT</th></tr></thead>
+    <tbody>
+      <tr><td>Kurus, tingkat berat</td><td>kurang dari 17,0</td></tr>
+      <tr><td>Kurus, tingkat ringan</td><td>17,0 – 18,4</td></tr>
+      <tr><td>Normal</td><td>18,5 – 25,0</td></tr>
+      <tr><td>Gemuk, tingkat ringan</td><td>25,1 – 27,0</td></tr>
+      <tr><td>Gemuk, tingkat berat (obesitas)</td><td>lebih dari 27,0</td></tr>
+    </tbody>
+  </table></div>
+  <p><b>Contoh:</b> berat 62 kg dan tinggi 161 cm (1,61 m). IMT = 62 ÷ (1,61 × 1,61) = 62 ÷ 2,59 ≈ 23,9, tergolong normal.</p>
+  <p class="note">IMT tidak membedakan otot dan lemak. Atlet berotot bisa punya IMT tinggi tanpa kelebihan lemak. Lingkar perut 90 cm atau lebih (pria) atau 80 cm atau lebih (wanita) menandai obesitas sentral.</p>
+
+  <h3>Berat badan ideal dan tinggi badan</h3>
+  <p>Cara cepat menghitung berat badan ideal adalah rumus Broca yang dimodifikasi:</p>
+  <ul>
+    <li><b>Pria:</b> berat ideal = (tinggi badan − 100) − 10%, atau (TB − 100) × 0,90.</li>
+    <li><b>Wanita:</b> berat ideal = (tinggi badan − 100) − 15%, atau (TB − 100) × 0,85.</li>
+  </ul>
+  <p>Cara lain memakai IMT: berat badan normal untuk tinggimu adalah 18,5 sampai 25,0 dikalikan tinggi dalam meter kuadrat. Dari situ juga bisa dicari rentang tinggi badan yang membuat berat badanmu tergolong normal: tinggi (m) = √(berat ÷ IMT). Tinggi badan sendiri ditentukan genetik dan gizi, jadi yang bisa diatur adalah berat badan.</p>
+
+  <div class="calc">
+    <form id="imtform" novalidate>
+      <div class="row">
+        <label for="bb">Berat badan (kg)<input id="bb" type="text" inputmode="decimal" value="60" autocomplete="off"></label>
+        <label for="tb">Tinggi badan (cm)<input id="tb" type="text" inputmode="decimal" value="165" autocomplete="off"></label>
+        <label for="jk">Jenis kelamin<select id="jk"><option value="p">Pria</option><option value="w">Wanita</option></select></label>
+      </div>
+      <button type="submit" class="qbtn">Hitung</button>
+    </form>
+    <div class="calcout" id="imtout" aria-live="polite"></div>
+    <p style="font-size:.82rem; color:var(--muted); margin-top:8px">Angka awal hanya contoh. Ganti dengan datamu.</p>
+  </div>
+
+  <h3>Denyut nadi</h3>
+  <p>Denyut nadi adalah jumlah denyutan arteri per menit, sesuai dengan detak jantung. Saat istirahat, denyut nadi normal sekitar 60 sampai 100 kali per menit. Orang yang terlatih bisa punya denyut istirahat lebih rendah.</p>
+  <h3>Cara menghitung denyut nadi</h3>
+  <ul>
+    <li>Raba arteri di pergelangan tangan sisi ibu jari (arteri radialis) atau di leher samping tenggorokan (arteri karotis), memakai ujung jari telunjuk dan jari tengah. Jangan memakai ibu jari karena ibu jari punya denyut sendiri.</li>
+    <li>Hitung selama 60 detik untuk hasil paling akurat. Bisa juga 30 detik lalu dikali 2, atau 15 detik lalu dikali 4.</li>
+    <li>Ukur saat istirahat untuk denyut istirahat, dan segera setelah latihan untuk melihat beban latihan.</li>
+  </ul>
+  <div class="formula">Denyut nadi maksimal (DNM) = 220 − umur<br>Batas bawah latihan = 60% × DNM &nbsp;·&nbsp; Batas atas = 85% × DNM</div>
+  <p><b>Contoh:</b> siswa berumur 17 tahun. DNM = 220 − 17 = 203. Zona latihan = 0,60 × 203 sampai 0,85 × 203, yaitu sekitar 122 sampai 173 kali per menit. Berlatih di zona ini melatih daya tahan jantung dan paru tanpa memaksa berlebihan.</p>
+  <p>Cara yang lebih tepat (Karvonen) memperhitungkan denyut istirahat: denyut target = [(DNM − denyut istirahat) × intensitas] + denyut istirahat.</p>
+
+  <div class="calc">
+    <form id="nform" novalidate>
+      <div class="row">
+        <label for="umur">Umur (tahun)<input id="umur" type="text" inputmode="numeric" value="17" autocomplete="off"></label>
+        <label for="dni">Denyut istirahat (kali/menit, boleh dikosongkan)<input id="dni" type="text" inputmode="numeric" value="72" autocomplete="off"></label>
+      </div>
+      <button type="submit" class="qbtn">Hitung</button>
+    </form>
+    <div class="calcout" id="nout" aria-live="polite"></div>
+    <p style="font-size:.82rem; color:var(--muted); margin-top:8px">Angka awal hanya contoh. Ganti dengan datamu.</p>
+  </div>
+</section>
+
+<section id="kuis">
+  <style>
+    :root{ --ok:#1b7f4b; --okbg:#e3f4ea; --bad:#b42318; --badbg:#fde9e7 }
+    @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --ok:#5fd28f; --okbg:#173326; --bad:#ff8a7e; --badbg:#3a1c1a } }
+    :root[data-theme="dark"]{ --ok:#5fd28f; --okbg:#173326; --bad:#ff8a7e; --badbg:#3a1c1a }
+    .qscore{font-family:var(--f-head); font-weight:500; margin:10px 0 14px; color:var(--muted); font-variant-numeric:tabular-nums}
+    .qcard{background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 14px; margin:0 0 12px; min-width:0}
+    .qcard legend{padding:0; width:100%}
+    .qtag{display:block; font-size:.75rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); margin-bottom:2px}
+    .qtext{font-weight:600}
+    .qopt{display:block; width:100%; text-align:left; font:inherit; color:var(--fg); background:var(--bg); border:1px solid var(--line); border-radius:8px; padding:10px 12px; margin-top:8px; cursor:pointer}
+    .qopt:hover:not(:disabled){border-color:var(--accent)}
+    .qopt:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+    .qopt:disabled{cursor:default}
+    .qopt.ok{border-color:var(--ok); background:var(--okbg)}
+    .qopt.bad{border-color:var(--bad); background:var(--badbg)}
+    .qfb{margin:10px 0 0; font-size:.92rem}
+    .qfb b.ok{color:var(--ok)} .qfb b.bad{color:var(--bad)}
+    .qresult{background:var(--chip); border-radius:8px; padding:14px; margin:6px 0 12px}
+    .qresult b{font-family:var(--f-head); font-size:1.3rem}
+    .qbtn{font:inherit; font-family:var(--f-head); font-weight:500; color:#fff; background:var(--accent); border:0; border-radius:8px; padding:10px 18px; cursor:pointer}
+    .qbtn:focus-visible{outline:2px solid var(--fg); outline-offset:2px}
+  </style>
+  <h2>Kuis</h2>
+  <p>25 soal pilihan ganda: 15 soal dasar dan 10 soal HOTS (analisis dan hitungan). Pilih satu jawaban, lalu penjelasannya langsung muncul. Jawaban yang benar memunculkan confetti.</p>
+  <div class="qscore" id="qscore" aria-live="polite">Terjawab 0 dari 25 · Skor 0</div>
+  <div id="quiz"></div>
+  <div id="qresult" aria-live="polite"></div>
+  <button type="button" class="qbtn" id="qreset">Ulangi kuis</button>
+</section>
+
+<section id="sumber">
+  <h2>Sumber</h2>
+  <ul class="src">
+    <li><a href="https://www.idntimes.com/sport/arena/ukuran-lapangan-bola-voli-dan-sejarahnya-01-g3w32-d1pmws">IDN Times: ukuran lapangan bola voli</a></li>
+    <li><a href="https://www.detik.com/edu/detikpedia/d-5808356/peraturan-permainan-bola-voli-untuk-pemula-ini-penjelasannya/amp">detikEdu: peraturan permainan bola voli</a></li>
+    <li><a href="https://www.viva.co.id/sport/1466167-jumlah-pemain-bola-voli">VIVA: jumlah pemain dan posisi bola voli</a></li>
+    <li><a href="https://www.bola.com/ragam/read/6029655/istilah-istilah-dalam-bola-voli-yang-perlu-diketahui">Bola.com: istilah dalam bola voli</a></li>
+    <li><a href="https://www.theartofcoachingvolleyball.com/ref-signals/">The Art of Coaching Volleyball: isyarat wasit voli</a></li>
+    <li><a href="https://www.idntimes.com/sport/arena/ukuran-lapangan-bola-basket-gambar-sejarah-01-g3w32-rs7hmh">IDN Times: ukuran lapangan bola basket</a></li>
+    <li><a href="https://www.inews.id/playlists/peraturan-permainan-bola-basket-menurut-fiba-mulai-dari-waktu-bertanding-hingga-pelanggaran">iNews: peraturan basket menurut FIBA</a></li>
+    <li><a href="https://www.inews.id/playlists/20-arti-isyarat-wasit-dalam-bola-basket-atlet-dan-penggemar-basket-wajib-paham">iNews: isyarat wasit bola basket</a></li>
+    <li><a href="https://www.bola.com/ragam/read/4944460/macam-macam-pelanggaran-dalam-permainan-bola-basket">Bola.com: macam-macam pelanggaran bola basket</a></li>
+    <li><a href="https://core.ac.uk/download/33523215.pdf">Butir tes dan norma TKJI (core.ac.uk)</a></li>
+    <li><a href="https://www.kemkes.go.id/id/hati-hati-anak-diabetes">Kemenkes: diabetes pada anak</a></li>
+    <li><a href="https://www.msdmanuals.com/id/home/infeksi/infeksi-menular-seksual-ims/gambaran-umum-infeksi-menular-seksual-ims">MSD Manual: gambaran umum infeksi menular seksual</a></li>
+    <li><a href="https://health.detik.com/berita-detikhealth/d-6789477/berapa-imt-yang-normal-ini-definisi-dan-cara-mengukurnya">detikHealth: IMT normal dan cara mengukurnya (klasifikasi Kemenkes)</a></li>
+    <li><a href="https://www.halodoc.com/artikel/rumus-menghitung-denyut-nadi-lengkap-dengan-cara-cepat">Halodoc: rumus menghitung denyut nadi</a></li>
+  </ul>
+</section>
+</div>
+
+<!-- Pecahan lapangan basket yang dipakai ulang oleh dua diagram -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="half">
+      <path class="ln" d="M280 0 H0 V300 H280"/>
+      <circle class="ln" cx="280" cy="150" r="36"/>
+      <rect x="0" y="101" width="116" height="98" fill="var(--ckey)" fill-opacity=".55" stroke="var(--cline)" stroke-width="2"/>
+      <path class="ln" d="M116 114 A36 36 0 0 1 116 186"/>
+      <path class="ln" stroke-dasharray="5 5" d="M116 114 A36 36 0 0 0 116 186"/>
+      <path class="ln" d="M31.5 125 A25 25 0 0 1 31.5 175"/>
+      <path class="ln" d="M0 18 H59.8 A135 135 0 0 1 59.8 282 H0"/>
+      <line x1="24" y1="132" x2="24" y2="168" stroke="var(--cline)" stroke-width="4"/>
+      <circle cx="31.5" cy="150" r="4.5" fill="none" stroke="#e8590c" stroke-width="2.5"/>
+    </g>
+  </defs>
+</svg>
+
+<script>
+(function(){
+  function volley(sub, hi){
+    var pos = {4:[75,85],3:[165,85],2:[255,85],5:[75,225],6:[165,225],1:[255,225]};
+    var s = '<svg viewBox="0 0 330 370" role="img" aria-label="Lapangan bola voli dengan nomor posisi pemain">';
+    s += '<defs><marker id="arr" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#ffd8a8"/></marker></defs>';
+    s += '<rect x="30" y="40" width="270" height="270" fill="var(--vcourt)"/>';
+    s += '<rect x="30" y="40" width="270" height="90" fill="var(--vfront)"/>';
+    s += '<rect x="30" y="40" width="270" height="270" fill="none" stroke="var(--cline)" stroke-width="2.5"/>';
+    s += '<line x1="30" y1="130" x2="300" y2="130" stroke="var(--cline)" stroke-width="2"/>';
+    s += '<line x1="15" y1="40" x2="315" y2="40" stroke="var(--fg)" stroke-width="4"/>';
+    s += '<circle cx="30" cy="40" r="4" fill="var(--accent)"/><circle cx="300" cy="40" r="4" fill="var(--accent)"/>';
+    s += '<text x="165" y="28" text-anchor="middle" font-size="12" font-weight="600" fill="var(--fg)">NET</text>';
+    s += '<text x="36" y="124" font-size="10" class="t-court">garis serang (3 m dari net)</text>';
+    s += '<text x="36" y="56" font-size="10" class="t-court">baris depan</text>';
+    s += '<text x="36" y="144" font-size="10" class="t-court">baris belakang</text>';
+    s += '<rect x="30" y="310" width="270" height="38" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="5 4"/>';
+    s += '<text x="165" y="333" text-anchor="middle" font-size="11" fill="var(--muted)">area servis (lebar 9 m)</text>';
+    s += '<text x="165" y="364" text-anchor="middle" font-size="11" fill="var(--muted)">garis belakang</text>';
+    if(!sub){
+      s += '<path d="M165 117 A38 38 0 1 1 127 155" fill="none" stroke="#ffd8a8" stroke-width="2.5" marker-end="url(#arr)"/>';
+      s += '<text x="165" y="158" text-anchor="middle" font-size="10" fill="#ffd8a8">rotasi</text>';
+    }
+    for(var k in pos){
+      var p = pos[k], isServer = (k==='1');
+      s += '<circle cx="'+p[0]+'" cy="'+p[1]+'" r="21" fill="var(--card)" stroke="'+(isServer?'var(--accent)':'var(--cline)')+'" stroke-width="'+(isServer?3:1.5)+'"/>';
+      s += '<text x="'+p[0]+'" y="'+(p[1]+(sub?-1:6))+'" text-anchor="middle" font-size="'+(sub?15:19)+'" font-weight="700" fill="var(--fg)" font-family="Space Grotesk, sans-serif">'+k+'</text>';
+      if(sub){ s += '<text x="'+p[0]+'" y="'+(p[1]+12)+'" text-anchor="middle" font-size="10" font-weight="600" fill="var(--blue)">'+sub[k]+'</text>'; }
+    }
+    s += '</svg>';
+    return s;
+  }
+  var roles = {1:'Tosser',2:'Spiker',3:'Quicker',4:'Univ.',5:'Spiker',6:'Quicker'};
+  document.getElementById('vb1').innerHTML = volley(null);
+  document.getElementById('vb2').innerHTML = volley(roles);
+
+  var bb1 = '<svg viewBox="-8 -26 596 334" role="img" aria-label="Lapangan bola basket FIBA tampak atas">'
+    + '<rect x="0" y="0" width="560" height="300" fill="var(--wood)"/>'
+    + '<use href="#half"/><use href="#half" transform="translate(560,0) scale(-1,1)"/>'
+    + '<text x="280" y="-10" text-anchor="middle" font-size="13" font-weight="600" fill="var(--fg)">28 m</text>'
+    + '<text x="578" y="150" text-anchor="middle" font-size="13" font-weight="600" fill="var(--fg)" transform="rotate(90 578 150)">15 m</text>'
+    + '<text x="58" y="154" text-anchor="middle" font-size="11" font-weight="600" class="t-wood">key</text>'
+    + '<text x="502" y="154" text-anchor="middle" font-size="11" font-weight="600" class="t-wood">key</text>'
+    + '<text x="215" y="262" text-anchor="middle" font-size="10" class="t-wood">garis 3 angka</text>'
+    + '<text x="215" y="40" text-anchor="middle" font-size="10" class="t-wood">garis 3 angka</text>'
+    + '<text x="280" y="150" text-anchor="middle" font-size="10" class="t-wood">tengah</text>'
+    + '</svg>';
+  document.getElementById('bb1').innerHTML = bb1;
+
+  var pl = [[1,'PG',200,150],[2,'SG',135,248],[3,'SF',135,52],[4,'PF',85,100],[5,'C',48,200]];
+  var bb2 = '<svg viewBox="-8 -8 316 316" role="img" aria-label="Setengah lapangan basket dengan lima posisi pemain">'
+    + '<rect x="0" y="0" width="300" height="300" fill="var(--wood)"/>'
+    + '<use href="#half"/>';
+  pl.forEach(function(p){
+    bb2 += '<circle cx="'+p[2]+'" cy="'+p[3]+'" r="15" fill="var(--accent)" stroke="var(--card)" stroke-width="2"/>'
+        + '<text x="'+p[2]+'" y="'+(p[3]+5)+'" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" font-family="Space Grotesk, sans-serif">'+p[0]+'</text>'
+        + '<text x="'+p[2]+'" y="'+(p[3]+30)+'" text-anchor="middle" font-size="11" font-weight="600" class="t-wood">'+p[1]+'</text>';
+  });
+  bb2 += '</svg>';
+  document.getElementById('bb2').innerHTML = bb2;
+})();
+</script>
+<script>
+(function(){
+  var Q = [
+    {t:'Bola voli', q:'Berapa ukuran lapangan bola voli indoor standar?', o:['15 × 9 m','18 × 12 m','18 × 9 m','16 × 8 m'], a:2, e:'Lapangan voli indoor 18 × 9 m. Ukuran 16 × 8 m dipakai untuk voli pantai.'},
+    {t:'Bola voli', q:'Dari kiri ke kanan, urutan posisi pemain baris depan (pemain menghadap net) adalah...', o:['2, 3, 4','4, 3, 2','5, 6, 1','1, 6, 5'], a:1, e:'Baris depan: posisi 4 kiri, 3 tengah, 2 kanan. Baris belakang: 5 kiri, 6 tengah, 1 kanan.'},
+    {t:'Bola voli', q:'Pemain bertahan khusus yang hanya main di baris belakang dan berseragam beda warna disebut...', o:['Tosser','Quicker','Libero','Universal'], a:2, e:'Libero adalah pemain bertahan khusus. Ia tidak menyerang bola di atas net dan bisa menggantikan pemain belakang tanpa dihitung pergantian.'},
+    {t:'Bola voli', q:'Satu tim maksimal boleh menyentuh bola berapa kali sebelum bola harus menyeberang net (blok tidak dihitung)?', o:['2 kali','3 kali','4 kali','5 kali'], a:1, e:'Maksimal tiga sentuhan. Sentuhan keempat disebut empat sentuhan dan wasit mengangkat empat jari.'},
+    {t:'Bola basket', q:'Berapa tinggi ring basket dari lantai?', o:['2,43 m','2,75 m','3,05 m','3,50 m'], a:2, e:'Ring setinggi 3,05 m. Angka 2,43 m adalah tinggi net voli putra.'},
+    {t:'Bola basket', q:'Posisi yang bertugas mengatur serangan dan membawa bola dari area sendiri adalah...', o:['Center','Point guard','Power forward','Small forward'], a:1, e:'Point guard (PG) adalah pengatur serangan dan pembawa bola.'},
+    {t:'Bola basket', q:'Pemain dinyatakan travelling (walking) bila...', o:['Menyentuh garis tengah lalu berbalik','Menahan bola lebih dari 24 detik','Membawa bola lebih dari dua langkah tanpa dribble','Mulai dribble setelah memegang bola dengan dua tangan'], a:2, e:'Travelling adalah membawa bola lebih dari dua langkah tanpa dribble, atau menggeser kaki poros. Pilihan terakhir adalah double dribble.'},
+    {t:'Bola basket', q:'Menurut aturan FIBA, pemain keluar dari pertandingan (foul out) setelah melakukan berapa foul?', o:['3','4','5','6'], a:2, e:'Pemain yang mencapai 5 foul dikeluarkan dari pertandingan.'},
+    {t:'TKJI', q:'Lari 60 meter pada TKJI mengukur komponen kesegaran jasmani...', o:['Kecepatan','Daya tahan jantung dan paru','Kelentukan','Daya ledak otot tungkai'], a:0, e:'Lari 60 m mengukur kecepatan. Daya tahan jantung dan paru diukur dengan lari 1200 m (putra) atau 1000 m (putri).'},
+    {t:'TKJI', q:'Tes yang mengukur daya ledak (power) otot tungkai adalah...', o:['Baring duduk','Gantung siku tekuk','Lari 1200 m','Loncat tegak'], a:3, e:'Loncat tegak mengukur daya ledak otot tungkai. Baring duduk mengukur otot perut.'},
+    {t:'TKJI', q:'Seorang siswa mendapat jumlah nilai TKJI 19. Klasifikasinya adalah...', o:['Baik sekali','Baik','Sedang','Kurang'], a:1, e:'Jumlah nilai 18 sampai 21 termasuk Baik. Baik sekali 22 sampai 25, Sedang 14 sampai 17.'},
+    {t:'Diabetes', q:'Insulin, hormon pengatur gula darah, dihasilkan oleh organ...', o:['Hati','Ginjal','Pankreas','Lambung'], a:2, e:'Insulin dibuat oleh pankreas. Pada diabetes tipe 1 pankreas tidak menghasilkan cukup insulin.'},
+    {t:'Diabetes', q:'Berikut yang BUKAN gejala khas diabetes adalah...', o:['Sering haus','Sering buang air kecil','Berat badan turun drastis','Pilek dan bersin terus-menerus'], a:3, e:'Gejala khas diabetes: sering haus, sering lapar, sering buang air kecil, berat badan turun, dan mudah lelah. Pilek dan bersin bukan gejalanya.'},
+    {t:'PMS', q:'Penyakit menular seksual yang dikenal juga dengan nama raja singa disebabkan oleh bakteri dan bernama...', o:['Sifilis','Herpes genital','Trikomoniasis','Hepatitis B'], a:0, e:'Sifilis (raja singa) disebabkan bakteri dan bisa diobati dengan antibiotik bila terdeteksi dini.'},
+    {t:'PMS', q:'HIV TIDAK menular melalui...', o:['Berbagi jarum suntik','Bersalaman dan berpelukan','Dari ibu ke bayi saat melahirkan','Transfusi darah yang tidak diperiksa'], a:1, e:'HIV tidak menular lewat bersalaman, berpelukan, makan bersama, atau memakai toilet yang sama. Penderita tidak boleh dikucilkan.'},
+    {h:1, t:'Bola voli', q:'Tim A memenangkan hak servis dari lawan (side out). Pemain yang tadinya di posisi 2 akan pindah ke posisi...', o:['Posisi 1 dan menjadi penservis','Posisi 3','Posisi 4','Posisi 6'], a:0, e:'Rotasi searah jarum jam: 2 → 1 → 6 → 5 → 4 → 3 → 2. Pemain yang masuk ke posisi 1 menjadi penservis.'},
+    {h:1, t:'Bola voli', q:'Panitia memasang net setinggi 2,43 m untuk pertandingan putra. Setelah itu akan dimainkan pertandingan putri di lapangan yang sama. Tindakan yang tepat adalah...', o:['Net dibiarkan 2,43 m karena aturannya sama','Net dinaikkan menjadi 2,24 m','Net diturunkan menjadi 2,24 m','Net diturunkan menjadi 2,00 m'], a:2, e:'Net putri 2,24 m, lebih rendah dari net putra 2,43 m. Jadi net harus diturunkan.'},
+    {h:1, t:'Bola basket', q:'Seorang penyerang berdiri di dalam daerah kunci selama 4 detik sementara timnya menguasai bola. Wasit meniup peluit karena pelanggaran...', o:['3 detik','Travelling','Carrying','Backcourt'], a:0, e:'Penyerang tidak boleh diam di daerah kunci lebih dari 3 detik saat timnya menguasai bola.'},
+    {h:1, t:'Bola basket', q:'Seorang pemain menembak dengan salah satu kakinya menginjak garis tiga angka dan bola masuk ring. Nilai tembakannya...', o:['3 angka','2 angka','1 angka','Tidak sah'], a:1, e:'Garis tiga angka termasuk daerah dua angka. Tembakan baru bernilai 3 jika kaki penembak sepenuhnya di luar garis.'},
+    {h:1, t:'TKJI', q:'Rani (putri, 16 tahun) mendapat nilai: lari 60 m = 3, gantung siku tekuk = 2, baring duduk = 4, loncat tegak = 3, lari 1000 m = 4. Kesimpulan yang tepat adalah...', o:['Jumlah 16 (Sedang), paling lemah pada kekuatan otot lengan dan bahu','Jumlah 16 (Baik), paling lemah pada kecepatan','Jumlah 14 (Sedang), paling lemah pada daya tahan jantung dan paru','Jumlah 18 (Baik), paling lemah pada otot perut'], a:0, e:'3 + 2 + 4 + 3 + 4 = 16, klasifikasi Sedang (14 sampai 17). Nilai terendah ada di gantung siku tekuk, yang mengukur otot lengan dan bahu.'},
+    {h:1, t:'TKJI', q:'Budi (putra, 17 tahun) pada tes loncat tegak mencatat jangkauan berdiri 205 cm dan jangkauan loncat terbaik 258 cm. Berapa nilai tesnya?', o:['Nilai 2','Nilai 3','Nilai 4','Nilai 5'], a:1, e:'Selisih 258 − 205 = 53 cm. Untuk putra, 50 sampai 59 cm bernilai 3.'},
+    {h:1, t:'IMT', q:'Rudi, tinggi 168 cm dan berat 75 kg. Hasil IMT dan kategorinya adalah...', o:['IMT 26,6, gemuk tingkat ringan','IMT 22,3, normal','IMT 26,6, normal','IMT 44,6, obesitas'], a:0, e:'IMT = 75 ÷ (1,68 × 1,68) = 75 ÷ 2,82 ≈ 26,6. Rentang 25,1 sampai 27,0 termasuk gemuk tingkat ringan.'},
+    {h:1, t:'Denyut nadi', q:'Seorang siswa berumur 17 tahun berlatih daya tahan di zona 60% sampai 85% denyut nadi maksimal. Kisaran denyut nadi latihannya sekitar...', o:['122 – 173 kali per menit','100 – 150 kali per menit','146 – 197 kali per menit','60 – 100 kali per menit'], a:0, e:'DNM = 220 − 17 = 203. Batas bawah 0,60 × 203 ≈ 122 dan batas atas 0,85 × 203 ≈ 173.'},
+    {h:1, t:'Diabetes', q:'Dimas (17 tahun) berat badannya berlebih, jarang berolahraga, hampir tiap hari minum minuman manis, dan ayahnya penderita diabetes. Langkah pencegahan diabetes tipe 2 yang paling tepat untuknya adalah...', o:['Menunggu gejala muncul baru ke dokter','Berolahraga teratur, mengurangi gula, menjaga berat badan, dan memeriksa gula darah','Berhenti makan nasi sama sekali','Minum suplemen penurun gula tanpa pemeriksaan'], a:1, e:'Dimas punya banyak faktor risiko. Pencegahannya gizi seimbang, aktivitas fisik teratur, berat badan ideal, dan pemeriksaan rutin.'},
+    {h:1, t:'PMS', q:'Temanmu bercerita bahwa ia positif HIV dan sedang menjalani pengobatan ARV. Sikap yang paling tepat adalah...', o:['Menjauhinya agar tidak tertular','Tetap berteman, menjaga kerahasiaannya, dan mendukungnya berobat','Memberi tahu teman sekelas agar mereka berhati-hati','Menolak mengajaknya ke kegiatan bersama'], a:1, e:'HIV tidak menular lewat pergaulan sehari-hari. Penderita perlu dukungan, bukan dijauhi atau dibocorkan rahasianya.'}
+  ];
+  var root = document.getElementById('quiz'), scoreEl = document.getElementById('qscore'), resEl = document.getElementById('qresult');
+  var answered = 0, score = 0, missed = {};
+
+  function updateScore(){
+    scoreEl.textContent = 'Terjawab ' + answered + ' dari ' + Q.length + ' · Skor ' + score;
+  }
+  function finish(){
+    var msg = score >= Math.round(Q.length * 0.85) ? 'Mantap, pemahamanmu sudah kuat.' : (score >= Math.round(Q.length * 0.6) ? 'Cukup baik. Ulangi bab yang masih salah.' : 'Baca ulang materinya, lalu coba lagi.');
+    var topics = Object.keys(missed);
+    var extra = topics.length ? ' Bab yang perlu diulang: ' + topics.join(', ') + '.' : ' Semua jawaban benar.';
+    resEl.innerHTML = '';
+    var box = document.createElement('div'); box.className = 'qresult';
+    var b = document.createElement('b'); b.textContent = 'Skor akhir ' + score + ' dari ' + Q.length;
+    var p = document.createElement('p'); p.style.margin = '6px 0 0'; p.textContent = msg + extra;
+    box.appendChild(b); box.appendChild(p); resEl.appendChild(box);
+  }
+  function build(){
+    root.innerHTML = ''; resEl.innerHTML = ''; answered = 0; score = 0; missed = {}; updateScore();
+    Q.forEach(function(item, i){
+      var f = document.createElement('fieldset'); f.className = 'qcard'; f.style.border = '1px solid var(--line)';
+      var lg = document.createElement('legend');
+      var tag = document.createElement('span'); tag.className = 'qtag'; tag.textContent = 'Soal ' + (i+1) + (item.h ? ' · HOTS' : '') + ' · ' + item.t;
+      var tx = document.createElement('span'); tx.className = 'qtext'; tx.textContent = item.q;
+      lg.appendChild(tag); lg.appendChild(tx); f.appendChild(lg);
+      var btns = [];
+      var fb = document.createElement('p'); fb.className = 'qfb'; fb.hidden = true;
+      item.o.forEach(function(text, j){
+        var bt = document.createElement('button'); bt.type = 'button'; bt.className = 'qopt';
+        bt.textContent = String.fromCharCode(65 + j) + '. ' + text;
+        bt.addEventListener('click', function(){
+          var rc = bt.getBoundingClientRect();
+          btns.forEach(function(x){ x.disabled = true; });
+          answered++;
+          var right = (j === item.a);
+          if(right){ score++; bt.classList.add('ok'); if(window.__confetti){ window.__confetti(rc.left + rc.width/2, rc.top + rc.height/2); } }
+          else { bt.classList.add('bad'); btns[item.a].classList.add('ok'); missed[item.t] = true; }
+          fb.hidden = false;
+          fb.innerHTML = '';
+          var st = document.createElement('b'); st.className = right ? 'ok' : 'bad'; st.textContent = right ? '✔ Benar. ' : '✘ Kurang tepat. ';
+          fb.appendChild(st); fb.appendChild(document.createTextNode(item.e));
+          updateScore();
+          if(answered === Q.length){ finish(); }
+        });
+        btns.push(bt); f.appendChild(bt);
+      });
+      f.appendChild(fb); root.appendChild(f);
+    });
+  }
+  document.getElementById('qreset').addEventListener('click', function(){
+    build();
+    var s = document.getElementById('kuis'); if(s && s.scrollIntoView){ s.scrollIntoView(); }
+  });
+  build();
+})();
+</script>
+<script>
+(function(){
+  /* ---------- Confetti ---------- */
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cv = null, ctx = null, parts = [], raf = 0;
+  var COLORS = ['#ff595e','#ffca3a','#8ac926','#1982c4','#6a4c93','#ff924c'];
+  function ensure(){
+    if(cv) return;
+    cv = document.createElement('canvas');
+    cv.setAttribute('aria-hidden','true');
+    cv.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:80';
+    document.body.appendChild(cv); ctx = cv.getContext('2d'); size();
+    window.addEventListener('resize', size);
+  }
+  function size(){
+    if(!cv) return; var d = window.devicePixelRatio || 1;
+    cv.width = Math.round(window.innerWidth * d); cv.height = Math.round(window.innerHeight * d);
+    ctx.setTransform(d,0,0,d,0,0);
+  }
+  function tick(){
+    ctx.clearRect(0,0,window.innerWidth,window.innerHeight);
+    parts = parts.filter(function(p){ return p.life > 0 && p.y < window.innerHeight + 30; });
+    parts.forEach(function(p){
+      p.vy += 0.22; p.vx *= 0.992; p.x += p.vx; p.y += p.vy; p.r += p.vr; p.life -= 1;
+      ctx.save(); ctx.translate(p.x,p.y); ctx.rotate(p.r);
+      ctx.globalAlpha = Math.min(1, p.life / 30); ctx.fillStyle = p.c;
+      ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h); ctx.restore();
+    });
+    if(parts.length){ raf = requestAnimationFrame(tick); } else { raf = 0; ctx.clearRect(0,0,window.innerWidth,window.innerHeight); }
+  }
+  window.__confetti = function(x, y, n){
+    if(reduce) return;
+    ensure(); n = n || 90;
+    for(var i=0;i<n;i++){
+      var a = Math.random() * Math.PI * 2, s = 3 + Math.random() * 7;
+      parts.push({x:x, y:y, vx:Math.cos(a)*s, vy:Math.sin(a)*s - 4, w:5+Math.random()*5, h:3+Math.random()*5,
+        r:Math.random()*6, vr:(Math.random()-.5)*.4, c:COLORS[i % COLORS.length], life:80 + Math.random()*50});
+    }
+    if(!raf){ raf = requestAnimationFrame(tick); }
+  };
+
+  /* ---------- Kalkulator ---------- */
+  function num(id){ var v = parseFloat(String(document.getElementById(id).value).replace(',', '.')); return isNaN(v) ? null : v; }
+  function f1(x){ return x.toFixed(1).replace('.', ','); }
+  function f0(x){ return String(Math.round(x)); }
+  function cat(b){
+    if(b < 17) return 'Kurus, tingkat berat';
+    if(b < 18.5) return 'Kurus, tingkat ringan';
+    if(b <= 25) return 'Normal';
+    if(b <= 27) return 'Gemuk, tingkat ringan';
+    return 'Gemuk, tingkat berat (obesitas)';
+  }
+  document.getElementById('imtform').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var bb = num('bb'), tb = num('tb'), jk = document.getElementById('jk').value, out = document.getElementById('imtout');
+    if(bb === null || tb === null || bb < 20 || bb > 300 || tb < 100 || tb > 250){
+      out.textContent = 'Isi berat badan 20 sampai 300 kg dan tinggi badan 100 sampai 250 cm.'; return;
+    }
+    var m = tb / 100, imt = bb / (m * m), ideal = (tb - 100) * (jk === 'p' ? 0.9 : 0.85);
+    var lo = 18.5 * m * m, hi = 25 * m * m;
+    var tlo = Math.sqrt(bb / 25) * 100, thi = Math.sqrt(bb / 18.5) * 100;
+    out.innerHTML = '<div class="big">IMT ' + f1(imt) + '</div><div><b>' + cat(imt) + '</b></div>' +
+      '<dl><dt>Berat ideal (Broca)</dt><dd>' + f1(ideal) + ' kg</dd>' +
+      '<dt>Berat normal (IMT 18,5 – 25,0)</dt><dd>' + f1(lo) + ' – ' + f1(hi) + ' kg</dd>' +
+      '<dt>Tinggi untuk berat ' + f1(bb) + ' kg agar IMT normal</dt><dd>' + f0(tlo) + ' – ' + f0(thi) + ' cm</dd></dl>';
+  });
+  document.getElementById('nform').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var u = num('umur'), r = num('dni'), out = document.getElementById('nout');
+    if(u === null || u < 10 || u > 100){ out.textContent = 'Isi umur 10 sampai 100 tahun.'; return; }
+    var dnm = 220 - u, lo = dnm * 0.6, hi = dnm * 0.85;
+    var html = '<div class="big">DNM ' + f0(dnm) + ' kali/menit</div><dl><dt>Zona latihan (60% – 85%)</dt><dd>' + f0(lo) + ' – ' + f0(hi) + ' kali/menit</dd>';
+    if(r !== null && r >= 30 && r <= 200){
+      var klo = (dnm - r) * 0.6 + r, khi = (dnm - r) * 0.85 + r;
+      var s = r < 60 ? 'Di bawah normal. Pada atlet bisa wajar.' : (r <= 100 ? 'Normal' : 'Di atas normal');
+      html += '<dt>Zona dengan Karvonen</dt><dd>' + f0(klo) + ' – ' + f0(khi) + ' kali/menit</dd><dt>Denyut istirahat ' + f0(r) + '</dt><dd>' + s + '</dd>';
+    }
+    out.innerHTML = html + '</dl>';
+  });
+  document.getElementById('imtform').dispatchEvent(new Event('submit', {cancelable:true}));
+  document.getElementById('nform').dispatchEvent(new Event('submit', {cancelable:true}));
+
+  /* ---------- Pop-up gambar ukuran ---------- */
+  var NS = 'http://www.w3.org/2000/svg';
+  function dim(x1,y1,x2,y2,label,lx,ly,d,fs){
+    var p = 'M'+x1+' '+y1+' L'+x2+' '+y2, st = 'style="--d:'+d+'s"';
+    return '<path class="du" pathLength="1" d="'+p+'" '+st+'/><path class="dl" pathLength="1" d="'+p+'" '+st+'/>' +
+      '<circle class="dh" cx="'+x1+'" cy="'+y1+'" r="'+(fs*.35)+'" '+st+'/><circle class="dh" cx="'+x2+'" cy="'+y2+'" r="'+(fs*.35)+'" '+st+'/>' +
+      '<text class="dt" x="'+lx+'" y="'+ly+'" text-anchor="middle" font-size="'+fs+'" '+st.replace('--d:','--d:')+'>'+label+'</text>';
+  }
+  function tag(x,y,t,fs,anchor){ return '<text class="tl" x="'+x+'" y="'+y+'" text-anchor="'+(anchor||'middle')+'" font-size="'+fs+'">'+t+'</text>'; }
+
+  function vcourt(extra, extraFirst){
+    var s = '<rect x="12" y="12" width="336" height="210" fill="var(--vfree)"/>' + (extraFirst || '');
+    s += '<rect x="54" y="54" width="252" height="126" fill="var(--vcourt)"/><rect x="54" y="54" width="126" height="126" fill="var(--vfront)" fill-opacity=".35"/>';
+    s += '<rect x="54" y="54" width="252" height="126" fill="none" stroke="var(--cline)" stroke-width="2"/>';
+    s += '<line x1="138" y1="54" x2="138" y2="180" stroke="var(--cline)" stroke-width="1.5"/><line x1="222" y1="54" x2="222" y2="180" stroke="var(--cline)" stroke-width="1.5"/>';
+    s += '<line x1="180" y1="46" x2="180" y2="188" stroke="var(--fg)" stroke-width="4"/>';
+    s += tag(180,43,'NET',9);
+    return s + extra;
+  }
+  var BH = '<path class="hls" d="M54 54 H306 V180 H54 Z"/>';
+  function court(){
+    var s = '', x0 = 24;
+    s += '<rect x="24" y="36" width="336" height="180" fill="var(--wood)"/>';
+    function half(){
+      return '<rect x="24" y="96.6" width="69.6" height="58.8" fill="var(--ckey)" fill-opacity=".6" stroke="var(--cline)" stroke-width="1.5"/>' +
+        '<path d="M93.6 104.4 A21.6 21.6 0 0 1 93.6 147.6" fill="none" stroke="var(--cline)" stroke-width="1.5"/>' +
+        '<path d="M93.6 104.4 A21.6 21.6 0 0 0 93.6 147.6" fill="none" stroke="var(--cline)" stroke-width="1.5" stroke-dasharray="4 3"/>' +
+        '<path d="M24 46.8 H59.9 A81 81 0 0 1 59.9 205.2 H24" fill="none" stroke="var(--cline)" stroke-width="1.5"/>' +
+        '<line x1="38" y1="118" x2="38" y2="134" stroke="var(--cline)" stroke-width="2.5"/><circle cx="42.9" cy="126" r="3.6" fill="none" stroke="#e8590c" stroke-width="2"/>';
+    }
+    s += '<rect x="24" y="36" width="336" height="180" fill="none" stroke="var(--cline)" stroke-width="2"/><line x1="192" y1="36" x2="192" y2="216" stroke="var(--cline)" stroke-width="1.5"/><circle cx="192" cy="126" r="21.6" fill="none" stroke="var(--cline)" stroke-width="1.5"/>';
+    s += half() + '<g transform="translate(384,0) scale(-1,1)">' + half() + '</g>';
+    return s;
+  }
+  function svg(vb, body, label){ return '<svg viewBox="'+vb+'" role="img" aria-label="'+label+'">' + body + '</svg>'; }
+
+  var D = {
+    'v-court': {title:'Lapangan bola voli: 18 × 9 m', cap:'Panjang 18 m dan lebar 9 m, luas 162 m². Net membagi lapangan jadi dua sisi masing-masing 9 × 9 m.',
+      f:function(){ return svg('0 0 360 240', vcourt(
+        dim(54,32,306,32,'18 m',180,26,0,14) + dim(328,54,328,180,'9 m',338,121,1.1,14),
+        '<rect class="hl" x="54" y="54" width="252" height="126" fill="#ffd23f"/>') + BH, 'Gambar ukuran lapangan voli'); }},
+    'v-attack': {title:'Garis serang: 3 m dari net', cap:'Garis serang berjarak 3 m dari garis tengah (net) dan membagi tiap sisi menjadi daerah depan dan belakang. Pemain baris belakang tidak boleh menyerang bola di atas net dari depan garis ini.',
+      f:function(){ return svg('0 0 360 240', vcourt(
+        '<path class="hls" d="M138 54 V180"/><path class="hls" d="M222 54 V180"/>' + dim(180,117,222,117,'3 m',201,107,0,14) + dim(180,150,138,150,'3 m',159,140,.5,14) +
+        tag(264,100,'daerah depan',9) + tag(264,150,'daerah belakang',9) ), 'Gambar garis serang voli'); }},
+    'v-net': {title:'Tinggi net: 2,43 m (putra) dan 2,24 m (putri)', cap:'Tampak samping. Net dipasang lebih tinggi untuk putra. Lebar net 1 m dan panjangnya sekitar 9,5 m.',
+      f:function(){
+        var u = 70, fy = 215, a = fy - 2.43*u, b = fy - 2.24*u, s = '';
+        s += '<rect x="0" y="'+fy+'" width="360" height="25" fill="var(--wood)"/><line x1="0" y1="'+fy+'" x2="360" y2="'+fy+'" stroke="var(--fg)" stroke-width="2"/>';
+        s += '<rect x="98" y="'+a+'" width="6" height="'+(fy-a)+'" fill="var(--fg)"/><rect x="104" y="'+a+'" width="50" height="'+u+'" fill="var(--vfront)" fill-opacity=".55" stroke="var(--fg)"/>';
+        s += '<rect x="238" y="'+b+'" width="6" height="'+(fy-b)+'" fill="var(--fg)"/><rect x="244" y="'+b+'" width="50" height="'+u+'" fill="var(--vfront)" fill-opacity=".55" stroke="var(--fg)"/>';
+        s += tag(129,a-8,'Putra',12) + tag(269,b-8,'Putri',12);
+        s += dim(80,fy,80,a,'2,43 m',60,(fy+a)/2,0,13) + dim(220,fy,220,b,'2,24 m',200,(fy+b)/2,1,13);
+        s += '<line class="gl" x1="80" y1="'+a+'" x2="98" y2="'+a+'"/><line class="gl" x1="220" y1="'+b+'" x2="238" y2="'+b+'"/>';
+        return svg('0 0 360 240', s, 'Gambar tinggi net voli'); }},
+    'v-free': {title:'Area bebas: minimal 3 m', cap:'Daerah di sekeliling lapangan harus bebas dari benda dan penonton. Minimal 3 m di semua sisi (pertandingan resmi tingkat tinggi memakai area yang lebih luas).',
+      f:function(){ return svg('0 0 360 240', vcourt(
+        dim(12,117,54,117,'3 m',33,107,0,13) + dim(100,12,100,54,'3 m',122,37,.8,13) + tag(180,134,'lapangan',10),
+        '<path class="hls" d="M12 12 H348 V222 H12 Z"/>'), 'Gambar area bebas lapangan voli'); }},
+    'b-court': {title:'Lapangan basket FIBA: 28 × 15 m', cap:'Panjang 28 m, lebar 15 m, semua garis lebar 5 cm. Ring di kedua ujung dan garis tengah membagi lapangan menjadi dua.',
+      f:function(){ return svg('0 0 430 250', court() + '<rect class="hl" x="24" y="36" width="336" height="180" fill="#ffd23f"/>' +
+        dim(24,24,360,24,'28 m',192,18,0,14) + dim(378,36,378,216,'15 m',398,129,1.1,14), 'Gambar ukuran lapangan basket'); }},
+    'b-ring': {title:'Tinggi ring: 3,05 m', cap:'Tinggi ring diukur dari lantai ke tepi atas ring. Diameter dalam ring 45 cm, papan pantul 1,80 × 1,05 m, dan sisi bawah papan 2,75 m dari lantai.',
+      f:function(){
+        var u = 55, fy = 230, ry = fy - 3.05*u, by = fy - 2.75*u, ty = by - 1.05*u, s = '';
+        s += '<rect x="0" y="'+fy+'" width="360" height="20" fill="var(--wood)"/><line x1="0" y1="'+fy+'" x2="360" y2="'+fy+'" stroke="var(--fg)" stroke-width="2"/>';
+        s += '<rect x="86" y="'+by+'" width="8" height="'+(fy-by)+'" fill="var(--fg)"/><rect x="94" y="'+ty+'" width="7" height="'+(1.05*u)+'" fill="var(--card)" stroke="var(--fg)" stroke-width="2"/>';
+        s += '<rect x="101" y="'+(ry-2)+'" width="'+(0.45*u)+'" height="4" fill="#e8590c"/>';
+        s += '<path d="M101 '+ry+' L108 '+(ry+26)+' H118 L'+(101+0.45*u)+' '+ry+'" fill="none" stroke="var(--fg)" stroke-width="1.5"/>';
+        s += '<line class="gl" x1="'+(101+0.45*u)+'" y1="'+ry+'" x2="230" y2="'+ry+'"/>';
+        s += dim(230,fy,230,ry,'3,05 m',275,(fy+ry)/2,0,16) + tag(60,ty+20,'papan',11) + tag(60,ty+34,'pantul',11);
+        return svg('0 0 360 250', s, 'Gambar tinggi ring basket'); }},
+    'b-three': {title:'Garis tiga angka: 6,75 m dari ring', cap:'Jarak diukur dari pusat ring ke tepi luar garis di tengah lapangan. Di dekat sudut (corner) jaraknya 6,60 m. Tembakan dari luar garis bernilai 3.',
+      f:function(){ return svg('10 24 210 204', court() + '<path class="hls" d="M24 46.8 H59.9 A81 81 0 0 1 59.9 205.2 H24"/>' +
+        dim(42.9,126,123.9,126,'6,75 m',83,117,0,8) + tag(150,60,'3 angka',9) + tag(75,126+30,'2 angka',9), 'Gambar garis tiga angka'); }},
+    'b-key': {title:'Daerah kunci: 4,9 × 5,8 m', cap:'Lebar 4,9 m dan panjang 5,8 m dari garis akhir sampai garis lemparan bebas. Penyerang tidak boleh berada di sini lebih dari 3 detik.',
+      f:function(){ return svg('10 74 170 112', court() + '<rect class="hl" x="24" y="96.6" width="69.6" height="58.8" fill="#ffd23f"/>' +
+        dim(24,168,93.6,168,'5,8 m',59,163,0,7) + dim(108,96.6,108,155.4,'4,9 m',130,129,1,7), 'Gambar daerah kunci'); }},
+    'b-circle': {title:'Lingkaran tengah: diameter 3,6 m', cap:'Tempat lompat bola (tip-off) untuk memulai pertandingan, tepat di titik tengah lapangan.',
+      f:function(){ return svg('150 90 84 72', court() + '<circle class="hls" cx="192" cy="126" r="21.6"/>' +
+        dim(170.4,126,213.6,126,'3,6 m',192,116,0,6), 'Gambar lingkaran tengah'); }}
+  };
+
+  var back = null, lastBtn = null, curKey = null;
+  function render(key){
+    var d = D[key]; curKey = key;
+    back.querySelector('.mfig').innerHTML = d.f();
+    back.querySelector('h3').textContent = d.title;
+    back.querySelector('p').textContent = d.cap;
+  }
+  function close(){
+    if(!back) return; back.remove(); back = null; document.removeEventListener('keydown', onKey);
+    if(lastBtn){ lastBtn.focus(); }
+  }
+  function onKey(e){ if(e.key === 'Escape'){ close(); } }
+  function open(key, btn){
+    lastBtn = btn;
+    back = document.createElement('div'); back.className = 'mback';
+    back.innerHTML = '<div class="modal" role="dialog" aria-modal="true" aria-labelledby="mtitle"><h3 id="mtitle"></h3><div class="mfig"></div><p></p>' +
+      '<div class="mbtns"><button type="button" class="qbtn" data-act="close">Tutup</button><button type="button" class="qbtn alt" data-act="replay">Putar animasi lagi</button></div></div>';
+    back.addEventListener('click', function(e){
+      if(e.target === back){ close(); return; }
+      var a = e.target.getAttribute && e.target.getAttribute('data-act');
+      if(a === 'close'){ close(); } else if(a === 'replay'){ render(curKey); }
+    });
+    document.body.appendChild(back); render(key);
+    document.addEventListener('keydown', onKey);
+    back.querySelector('[data-act="close"]').focus();
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.dim'), function(b){
+    b.addEventListener('click', function(){ open(b.getAttribute('data-dim'), b); });
+  });
+})();
+</script>
+
+</body></html>
